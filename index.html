@@ -4,18 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>joempakembali — The Raw & Unscripted Wedding Journal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #11100f;
-      --surface: #181715;
-      --border: rgba(235, 229, 220, 0.14);
-      --border-hover: rgba(235, 229, 220, 0.38);
-      --text-primary: #ebe5dc;
-      --text-secondary: #a89f94;
-      --accent: #c8b69e;
+      --bg: #0f0f0f;
+      --card: #171717;
+      --card-hover: #1e1e1e;
+      --border: #282828;
+      --text: #f5f5f5;
+      --muted: #a1a1aa;
+      --accent: #ffffff;
     }
 
     * {
@@ -25,132 +22,118 @@
     }
 
     body {
-      background-color: var(--bg);
-      color: var(--text-primary);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 300;
-      line-height: 1.6;
       min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 56px 20px 64px;
-      -webkit-font-smoothing: antialiased;
+      padding: 36px 20px;
+      line-height: 1.5;
     }
 
     .container {
       width: 100%;
       max-width: 420px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
       text-align: center;
     }
 
-    h1 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 500;
-      font-size: 38px;
-      letter-spacing: 0.04em;
-      line-height: 1.1;
-      color: var(--text-primary);
-      margin-bottom: 10px;
-    }
-
-    .tagline {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-style: italic;
-      font-size: 18px;
-      color: var(--text-secondary);
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
       margin-bottom: 8px;
     }
 
-    .location {
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      opacity: 0.75;
+    .bio {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 28px;
     }
 
-    .divider {
-      width: 36px;
-      height: 1px;
-      background-color: var(--border-hover);
-      margin: 34px 0;
+    .bio p {
+      margin-bottom: 2px;
     }
 
     .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: block;
       width: 100%;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .link-card {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 18px 22px;
-      background-color: var(--surface);
+      padding: 15px 18px;
+      background-color: var(--card);
+      color: var(--text);
       border: 1px solid var(--border);
+      border-radius: 12px;
       text-decoration: none;
-      color: var(--text-primary);
-      transition: all 0.25s ease;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
     }
 
-    .link-card:hover {
-      border-color: var(--border-hover);
-      background-color: #1f1d1a;
+    .btn:hover {
+      background-color: var(--card-hover);
+      border-color: #3a3a3a;
       transform: translateY(-1px);
     }
 
-    .link-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 21px;
-      font-weight: 500;
-      letter-spacing: 0.03em;
+    .btn-primary {
+      background-color: var(--accent);
+      color: #0f0f0f;
+      border-color: var(--accent);
+      font-weight: 600;
     }
 
-    .link-sub {
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      color: var(--text-secondary);
-      margin-top: 3px;
+    .btn-primary:hover {
+      background-color: #e4e4e7;
+      border-color: #e4e4e7;
     }
 
-    footer {
-      margin-top: 52px;
-      font-size: 10px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      opacity: 0.6;
+    .footer {
+      font-size: 0.78rem;
+      color: #71717a;
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <h1>joempakembali</h1>
-    <p class="tagline">The Raw &amp; Unscripted Wedding Journal</p>
-    <p class="location">Pekanbaru • Indonesia</p>
+    <h1 class="brand">joempakembali</h1>
 
-    <div class="divider"></div>
+    <div class="bio">
+      <p>The Raw &amp; Unscripted Wedding Journal</p>
+      <p>Pekanbaru based.</p>
+      <p>@berjoempakembali</p>
+    </div>
 
-    <section class="links" aria-label="Primary Links">
-      <a class="link-card" href="https://wa.me/6285183265652?text=Halo%20joempakembali%2C%20boleh%20minta%20info%20pricelist%20%26%20ketersediaan%20tanggal%3F" target="_blank" rel="noopener">
-        <span class="link-title">Booking &amp; Date Availability</span>
-        <span class="link-sub">WhatsApp — joempakembali</span>
+    <div class="links">
+      <a
+        class="btn btn-primary"
+        href="https://wa.me/6285183265652?text=Halo%20joempakembali%2C%20boleh%20minta%20info%20pricelist%20wedding%20content%20creator-nya%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Pricelist &amp; Booking
       </a>
 
-      <a class="link-card" href="https://instagram.com/berjoempakembali" target="_blank" rel="noopener">
-        <span class="link-title">Wedding Content Creator</span>
-        <span class="link-sub">by @berjoempakembali</span>
+      <a
+        class="btn"
+        href="https://instagram.com/berjoempakembali"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Wedding Content Creator (@berjoempakembali)
       </a>
-    </section>
+    </div>
 
-    <footer>&copy; 2026 joempakembali™. All rights reserved.</footer>
+    <footer class="footer">
+      &copy; joempakembali
+    </footer>
   </main>
 </body>
 </html>
